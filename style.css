@@ -1,0 +1,424 @@
+/* ================= GLOBAL RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ff4d6d;
+}
+
+.logo span {
+  color: #000;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #ff4d6d;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* ================= HERO ================= */
+.hero {
+  position: relative;
+  height: 90vh;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: 1s ease;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  z-index: 2;
+  padding: 0 20px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+}
+
+.btn {
+  background: #ff4d6d;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e63b5c;
+}
+
+/* SLIDER NAV */
+.slider-nav span {
+  position: absolute;
+  top: 50%;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+  z-index: 3;
+  padding: 10px;
+}
+
+.prev { left: 20px; }
+.next { right: 20px; }
+
+/* ================= PRODUCTS ================= */
+.products {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.products h2 {
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px,1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin-top: 10px;
+}
+
+.card p {
+  padding-bottom: 15px;
+  color: #777;
+}
+
+/* ================= PRICING ================= */
+.pricing {
+  background: #ffeef2;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.prices {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.price-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 250px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.price-card h4 {
+  color: #ff4d6d;
+  margin: 10px 0;
+}
+
+/* ================= TESTIMONIALS ================= */
+.testimonials {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.testimonial {
+  display: none;
+  max-width: 600px;
+  margin: auto;
+}
+
+.testimonial.active {
+  display: block;
+}
+
+/* ================= GALLERY ================= */
+.gallery {
+  padding: 80px 40px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.gallery-carousel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.g-track {
+  display: flex;
+  gap: 15px;
+  transition: transform 0.5s ease;
+}
+
+.g-track img {
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.g-prev, .g-next {
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* ================= ABOUT ================= */
+.about {
+  padding: 80px 40px;
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* ================= ORDER FORM ================= */
+.order {
+  padding: 80px 40px;
+  background: #ffeef2;
+  text-align: center;
+}
+
+.order h2 {
+  margin-bottom: 40px;
+  color: #ff4d6d;
+  font-size: 2.5rem;
+}
+
+.order-form {
+  max-width: 500px;
+  margin: auto;
+  display: grid;
+  gap: 20px;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.order-form input:focus,
+.order-form select:focus,
+.order-form textarea:focus {
+  outline: none;
+  border-color: #ff4d6d;
+  box-shadow: 0 0 8px rgba(255,77,109,0.3);
+}
+
+.order-form textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.order-form button {
+  background: #25D366;
+  color: white;
+  padding: 12px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.order-form button::before {
+  content: "📱";
+  font-size: 1.4rem;
+}
+
+.order-form button:hover {
+  background: #1ebe5d;
+}
+
+/* ================= CONTACT ================= */
+.contact {
+  background: #ff4d6d;
+  color: white;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.contact .btn {
+  background: white;
+  color: #ff4d6d;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: #111;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ================= BACK TO TOP ================= */
+.top-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 12px 15px;
+  font-size: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  z-index: 999;
+}
+
+.top-btn:hover {
+  background: #e63b5c;
+}
+
+/* ================= MOBILE ================= */
+@media(max-width: 768px) {
+  nav {
+    display: none;
+    position: absolute;
+    background: white;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    z-index: 999;
+  }
+
+  nav.open {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    margin: 0;
+  }
+
+  nav ul li {
+    border-bottom: 1px solid #eee;
+  }
+
+  nav ul li a {
+    display: block;
+    padding: 15px;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .g-track img {
+    width: 220px;
+  }
+
+  .order {
+    padding: 60px 20px;
+  }
+
+  .order h2 {
+    font-size: 2rem;
+  }
+}
+

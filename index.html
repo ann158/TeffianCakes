@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Teffian Cakes | Baked with Love</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- GOOGLE FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="logo">Teffian <span>Cakes</span></div>
+
+  <nav>
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="menu-btn">☰</div>
+</header>
+
+
+
+<!-- ================= HERO SLIDER ================= -->
+<section class="hero" id="home">
+
+  <div class="hero-slider">
+
+    <!-- SLIDE 1 -->
+    <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1665782670932-7fc408a0b655?w=600&auto=format&fit=crop&q=60');">
+      <div class="hero-text">
+        <h1>Freshly Baked With Love</h1>
+        <p>Delicious Cakes, Cupcakes & Pastries</p>
+        <a href="#contact" class="btn">Order Now</a>
+      </div>
+      <div class="open-everyday">🍰 Open Everyday • 8am – 8pm</div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?w=600&auto=format&fit=crop&q=60');">
+      <div class="hero-text">
+        <h1>Custom Cakes for Every Occasion</h1>
+        <p>Birthday • Wedding • Baby Shower • Graduation</p>
+        <a href="#products" class="btn">See Products</a>
+      </div>
+      <div class="open-everyday">🍰 Open Everyday • 8am – 8pm</div>
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=600&auto=format&fit=crop&q=60');">
+      <div class="hero-text">
+        <h1>Fresh & Flaky Pastries</h1>
+        <p>Treat Yourself Anytime</p>
+        <a href="#products" class="btn">View Products</a>
+      </div>
+      <div class="open-everyday">🍰 Open Everyday • 8am – 8pm</div>
+    </div>
+
+  </div>
+
+  <!-- SLIDER NAVIGATION BUTTONS -->
+  <div class="slider-nav">
+    <span class="prev">❮</span>
+    <span class="next">❯</span>
+  </div>
+
+</section>
+
+
+
+
+
+<!-- ================= PRODUCTS ================= -->
+<section class="products" id="products">
+  <h2>Our Popular Products</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="images/cake1.jpeg" alt="">
+      <h3>Cakes</h3>
+      <p>Birthday • Wedding • Custom</p>
+    </div>
+
+    <div class="card">
+      <img src="images/cupcakes1 - Copy.jpeg " alt="">
+      <h3>Cupcakes</h3>
+      <p>Perfect treats for parties</p>
+    </div>
+
+    <div class="card">
+      <img src="images/cake4 - Copy.jpeg" alt="cake">
+      <h3>Pastries</h3>
+      <p>Fresh & Flaky Goodness</p>
+    </div>
+
+    <div class="card">
+      <img src="images/cake3 - Copy.jpeg" alt="cake">
+      <h3>Special Orders</h3>
+      <p>Custom Designs & Themes</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- ================= PRICING ================= -->
+<section class="pricing" id="pricing">
+  <h2>Pricing Guide</h2>
+
+  <div class="prices">
+
+    <div class="price-card">
+      <h3>Small Cake</h3>
+      <h4>Ksh 2,000 – 3,500</h4>
+      <p>Feeds 6–10 People</p>
+    </div>
+
+    <div class="price-card">
+      <h3>Medium Cake</h3>
+      <h4>Ksh 4,000 – 6,500</h4>
+      <p>Feeds 12–18 People</p>
+    </div>
+
+    <div class="price-card">
+      <h3>Large Cake</h3>
+      <h4>Ksh 7,000+</h4>
+      <p>Custom Designs Available</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="testimonials">
+  <h2>Happy Customers</h2>
+
+  <div class="testimonial-slider">
+
+    <div class="testimonial active">
+      <p>"The cake was amazing! Perfect taste and design."</p>
+      <h4>- Sarah M.</h4>
+    </div>
+
+    <div class="testimonial">
+      <p>"Our wedding cake was a masterpiece! Beautiful & delicious."</p>
+      <h4>- James K.</h4>
+    </div>
+
+    <div class="testimonial">
+      <p>"Cupcakes are always fresh. My number one bakery!"</p>
+      <h4>- Linda W.</h4>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= ORDER FORM ================= -->
+<section class="order" id="order">
+  <h2>Place Your Order</h2>
+  <form class="order-form" id="orderForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+
+    <select id="product" required>
+      <option value="">Select Product</option>
+      <option value="Cake">Cake</option>
+      <option value="Cupcakes">Cupcakes</option>
+      <option value="Pastries">Pastries</option>
+      <option value="Custom Order">Custom Order</option>
+    </select>
+
+    <input type="date" id="date" required>
+    <textarea id="details" placeholder="Order Details (flavor, design, message)"></textarea>
+
+    <button type="submit">Submit Order</button>
+  </form>
+</section>
+
+
+
+<!-- ================= GALLERY ================= -->
+<section class="gallery" id="gallery">
+  <h2>Gallery</h2>
+
+  <div class="gallery-carousel">
+    <span class="g-prev">❮</span>
+
+    <div class="g-track">
+      <img src="images/babyshower cake - Copy.jpeg" alt="Baby Showe Cake">
+      <img src="images/birthday cake.jpeg" alt="Birthday Cake">
+      <img src="images/wedding cake.jpeg" alt="Wedding Cake">
+      <img src="images/cake .jpeg" alt="Cake">
+      <img src="images/cupcakes1 - Copy.jpeg" alt="Cuo Cakes">
+    </div>
+
+    <span class="g-next">❯</span>
+  </div>
+
+</section>
+
+
+
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <div class="about-box">
+    <h2>About Teffian Cakes</h2>
+
+    <p>
+      At Teffian Cakes, every bake is made with love, passion and excellence.
+      We create beautiful, delicious cakes and pastries that turn every celebration
+      into a sweet memory. Quality ingredients, stunning designs and great taste 
+      that is our promise.
+    </p>
+
+  </div>
+</section>
+
+
+
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <h2>Contact & Orders</h2>
+
+  <div class="contact-box">
+    <p>📞 Call / WhatsApp: <strong>+254 729244933</strong></p>
+    <p>📍 Location: Kisii,Nyanchwa, Kenya</p>
+
+    <a href="https://wa.me/254729244933" class="btn">
+      Chat on WhatsApp
+    </a>
+  </div>
+
+</section>
+
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <p>© 2026 Teffian Cakes • All Rights Reserved</p>
+</footer>
+
+
+<!-- MAIN SCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
