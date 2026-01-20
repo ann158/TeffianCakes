@@ -94,7 +94,6 @@ nav ul li a.active {
   color: white;
   text-align: center;
   z-index: 2;
-  padding: 0 20px;
 }
 
 .hero-text h1 {
@@ -119,6 +118,21 @@ nav ul li a.active {
 
 .btn:hover {
   background: #e63b5c;
+}
+
+/* HERO OPEN LABEL */
+.open-everyday {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 77, 109, 0.85);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  z-index: 2;
 }
 
 /* SLIDER NAV */
@@ -221,46 +235,6 @@ nav ul li a.active {
   display: block;
 }
 
-/* ================= GALLERY ================= */
-.gallery {
-  padding: 80px 40px;
-  background: #f9f9f9;
-  text-align: center;
-}
-
-.gallery-carousel {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  overflow: hidden;
-}
-
-.g-track {
-  display: flex;
-  gap: 15px;
-  transition: transform 0.5s ease;
-}
-
-.g-track img {
-  width: 280px;
-  height: 200px;
-  object-fit: cover;
-  border-radius: 12px;
-}
-
-.g-prev, .g-next {
-  font-size: 25px;
-  cursor: pointer;
-}
-
-/* ================= ABOUT ================= */
-.about {
-  padding: 80px 40px;
-  text-align: center;
-  max-width: 700px;
-  margin: auto;
-}
-
 /* ================= ORDER FORM ================= */
 .order {
   padding: 80px 40px;
@@ -305,6 +279,7 @@ nav ul li a.active {
   resize: none;
 }
 
+/* Submit Button */
 .order-form button {
   background: #25D366;
   color: white;
@@ -327,6 +302,47 @@ nav ul li a.active {
 
 .order-form button:hover {
   background: #1ebe5d;
+}
+
+/* ================= GALLERY ================= */
+.gallery {
+  padding: 80px 40px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.gallery-carousel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.g-track {
+  display: flex;
+  gap: 15px;
+  transition: transform 0.5s linear;
+}
+
+.g-track img {
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.g-prev, .g-next {
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* ================= ABOUT ================= */
+.about {
+  padding: 80px 40px;
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
 }
 
 /* ================= CONTACT ================= */
@@ -380,7 +396,6 @@ footer {
     top: 70px;
     right: 0;
     width: 100%;
-    z-index: 999;
   }
 
   nav.open {
@@ -389,7 +404,6 @@ footer {
 
   nav ul {
     flex-direction: column;
-    margin: 0;
   }
 
   nav ul li {
@@ -421,4 +435,3 @@ footer {
     font-size: 2rem;
   }
 }
-
